@@ -1,0 +1,9 @@
+httpx
+parsel
+typing-extensions
+httpx
+parsel
+typing-extensions
+argparse
+asyncio
+curl-cffi

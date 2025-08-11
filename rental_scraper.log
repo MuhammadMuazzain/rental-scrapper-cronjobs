@@ -1,0 +1,849 @@
+2025-07-05 09:00:14,736 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-05 09:00:14,736 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-05 09:00:14,736 - INFO - 📄 Pagination: max_pages=5, max_listings=150
+2025-07-05 09:00:14,736 - INFO - 🔍 Extract listings: True
+2025-07-05 09:00:14,737 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751698815s)
+2025-07-05 09:00:14,737 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-05 09:00:19,243 - INFO - ✅ Successfully generated session headers
+2025-07-05 09:00:19,244 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-05 09:00:19,611 - INFO - ✅ Headers refreshed successfully
+2025-07-05 09:00:19,631 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 09:00:19,631 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 09:00:19,631 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 09:00:19,631 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/ (attempt 1)
+2025-07-05 09:00:20,205 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-05 09:00:20,276 - INFO - ✅ Request successful: 200
+2025-07-05 09:00:20,281 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 09:00:20,281 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/: 335094 chars, 30 listings
+2025-07-05 09:00:20,282 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-05 09:00:26,393 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm
+2025-07-05 09:00:26,393 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-05 09:00:26,952 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-05 09:00:26,974 - INFO - ✅ Request successful: 200
+2025-07-05 09:00:26,979 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 09:00:26,979 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm: 331631 chars, 30 listings
+2025-07-05 09:00:26,980 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-05 09:00:32,856 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm
+2025-07-05 09:00:32,856 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-05 09:00:33,232 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-05 09:00:33,399 - INFO - ✅ Request successful: 200
+2025-07-05 09:00:33,403 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 09:00:33,403 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm: 327082 chars, 30 listings
+2025-07-05 09:00:33,404 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 09:00:39,130 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm
+2025-07-05 09:00:39,130 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-05 09:00:39,601 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-05 09:00:39,619 - INFO - ✅ Request successful: 200
+2025-07-05 09:00:39,623 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 09:00:39,623 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm: 326205 chars, 30 listings
+2025-07-05 09:00:39,624 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-05 09:00:44,796 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm
+2025-07-05 09:00:44,797 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-05 09:00:45,450 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-05 09:00:45,475 - INFO - ✅ Request successful: 200
+2025-07-05 09:00:45,480 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 09:00:45,480 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm: 326576 chars, 30 listings
+2025-07-05 09:00:45,481 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-05 09:00:52,065 - INFO - ✅ Pagination complete: Scraped 5 pages, 150 total listings
+2025-07-05 09:00:52,065 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 150 listings
+2025-07-05 09:00:52,067 - INFO - 💾 Page data saved to full_results.json
+2025-07-05 09:00:52,068 - INFO - 🏠 Listings saved to listings.json
+2025-07-05 17:37:59,691 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-05 17:37:59,692 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-05 17:37:59,692 - INFO - 📄 Pagination: max_pages=5, max_listings=150
+2025-07-05 17:37:59,692 - INFO - 🔍 Extract listings: True
+2025-07-05 17:37:59,692 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751729880s)
+2025-07-05 17:37:59,692 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-05 17:38:04,961 - INFO - ✅ Successfully generated session headers
+2025-07-05 17:38:04,961 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-05 17:38:05,346 - INFO - ✅ Headers refreshed successfully
+2025-07-05 17:38:05,369 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 17:38:05,369 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 17:38:05,369 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 17:38:05,369 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/ (attempt 1)
+2025-07-05 17:38:06,000 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-05 17:38:06,070 - INFO - ✅ Request successful: 200
+2025-07-05 17:38:06,075 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:38:06,075 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/: 334707 chars, 30 listings
+2025-07-05 17:38:06,076 - INFO - ⏳ Waiting 6.2s before next page...
+2025-07-05 17:38:12,305 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm
+2025-07-05 17:38:12,305 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-05 17:38:12,683 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-05 17:38:12,756 - INFO - ✅ Request successful: 200
+2025-07-05 17:38:12,760 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:38:12,761 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm: 331405 chars, 30 listings
+2025-07-05 17:38:12,762 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-05 17:38:18,015 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm
+2025-07-05 17:38:18,015 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-05 17:38:18,718 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-05 17:38:18,950 - INFO - ✅ Request successful: 200
+2025-07-05 17:38:18,954 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:38:18,954 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm: 327190 chars, 30 listings
+2025-07-05 17:38:18,955 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 17:38:24,690 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm
+2025-07-05 17:38:24,690 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-05 17:38:25,000 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-05 17:38:25,179 - INFO - ✅ Request successful: 200
+2025-07-05 17:38:25,183 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:38:25,183 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm: 326090 chars, 30 listings
+2025-07-05 17:38:25,184 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-05 17:38:30,475 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm
+2025-07-05 17:38:30,475 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-05 17:38:31,029 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-05 17:38:31,042 - INFO - ✅ Request successful: 200
+2025-07-05 17:38:31,047 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:38:31,047 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm: 326296 chars, 30 listings
+2025-07-05 17:38:31,049 - INFO - ⏳ Waiting 7.0s before next page...
+2025-07-05 17:38:38,028 - INFO - ✅ Pagination complete: Scraped 5 pages, 150 total listings
+2025-07-05 17:38:38,028 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 150 listings
+2025-07-05 17:38:38,030 - INFO - 💾 Page data saved to full_results.json
+2025-07-05 17:38:38,032 - INFO - 🏠 Listings saved to listings.json
+2025-07-05 17:58:34,356 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-05 17:58:34,356 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-05 17:58:34,356 - INFO - 📄 Pagination: max_pages=5, max_listings=150
+2025-07-05 17:58:34,356 - INFO - 🔍 Extract listings: True
+2025-07-05 17:58:34,356 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751731114s)
+2025-07-05 17:58:34,356 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-05 17:58:39,031 - INFO - ✅ Successfully generated session headers
+2025-07-05 17:58:39,031 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-05 17:58:39,413 - INFO - ✅ Headers refreshed successfully
+2025-07-05 17:58:39,435 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-viviendas/madrid-madrid/
+2025-07-05 17:58:39,435 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-viviendas/madrid-madrid/
+2025-07-05 17:58:39,435 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-viviendas/madrid-madrid/
+2025-07-05 17:58:39,435 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/madrid-madrid/ (attempt 1)
+2025-07-05 17:58:40,008 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/madrid-madrid/ "HTTP/2 200 OK"
+2025-07-05 17:58:40,076 - INFO - ✅ Request successful: 200
+2025-07-05 17:58:40,081 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:58:40,081 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/madrid-madrid/: 339017 chars, 30 listings
+2025-07-05 17:58:40,083 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-05 17:58:46,031 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-2.htm
+2025-07-05 17:58:46,031 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-2.htm (attempt 1)
+2025-07-05 17:58:46,761 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-2.htm "HTTP/2 200 OK"
+2025-07-05 17:58:46,965 - INFO - ✅ Request successful: 200
+2025-07-05 17:58:46,970 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:58:46,970 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-2.htm: 337085 chars, 30 listings
+2025-07-05 17:58:46,971 - INFO - ⏳ Waiting 5.6s before next page...
+2025-07-05 17:58:52,570 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-3.htm
+2025-07-05 17:58:52,570 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-3.htm (attempt 1)
+2025-07-05 17:58:53,078 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-3.htm "HTTP/2 200 OK"
+2025-07-05 17:58:53,415 - INFO - ✅ Request successful: 200
+2025-07-05 17:58:53,419 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:58:53,419 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-3.htm: 336816 chars, 30 listings
+2025-07-05 17:58:53,420 - INFO - ⏳ Waiting 6.4s before next page...
+2025-07-05 17:58:59,805 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-4.htm
+2025-07-05 17:58:59,805 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-4.htm (attempt 1)
+2025-07-05 17:59:00,615 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-4.htm "HTTP/2 200 OK"
+2025-07-05 17:59:00,633 - INFO - ✅ Request successful: 200
+2025-07-05 17:59:00,638 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:59:00,638 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-4.htm: 335546 chars, 30 listings
+2025-07-05 17:59:00,639 - INFO - ⏳ Waiting 5.5s before next page...
+2025-07-05 17:59:06,115 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-5.htm
+2025-07-05 17:59:06,116 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-5.htm (attempt 1)
+2025-07-05 17:59:07,003 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-5.htm "HTTP/2 200 OK"
+2025-07-05 17:59:07,142 - INFO - ✅ Request successful: 200
+2025-07-05 17:59:07,146 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 17:59:07,147 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/madrid-madrid/pagina-5.htm: 335784 chars, 30 listings
+2025-07-05 17:59:07,148 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-05 17:59:12,340 - INFO - ✅ Pagination complete: Scraped 5 pages, 150 total listings
+2025-07-05 17:59:12,340 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 150 listings
+2025-07-05 17:59:12,342 - INFO - 💾 Page data saved to full_results.json
+2025-07-05 17:59:12,343 - INFO - 🏠 Listings saved to listings.json
+2025-07-05 19:44:44,549 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-05 19:44:44,549 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-05 19:44:44,549 - INFO - 📄 Pagination: max_pages=50, max_listings=1500
+2025-07-05 19:44:44,549 - INFO - 🔍 Extract listings: True
+2025-07-05 19:44:44,549 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751737485s)
+2025-07-05 19:44:44,549 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-05 19:44:53,670 - INFO - ✅ Successfully generated session headers
+2025-07-05 19:44:53,670 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-05 19:44:54,298 - INFO - ✅ Headers refreshed successfully
+2025-07-05 19:44:54,319 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:44:54,319 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:44:54,319 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:44:54,319 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/ (attempt 1)
+2025-07-05 19:44:54,842 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-05 19:44:54,907 - INFO - ✅ Request successful: 200
+2025-07-05 19:44:54,912 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:44:54,912 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/: 334760 chars, 30 listings
+2025-07-05 19:44:54,914 - INFO - ⏳ Waiting 5.5s before next page...
+2025-07-05 19:45:00,411 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm
+2025-07-05 19:45:00,412 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-05 19:45:01,030 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-05 19:45:01,089 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:01,094 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:01,094 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm: 331658 chars, 30 listings
+2025-07-05 19:45:01,095 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-05 19:45:06,261 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm
+2025-07-05 19:45:06,261 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-05 19:45:06,835 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-05 19:45:06,864 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:06,869 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:06,869 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm: 327281 chars, 30 listings
+2025-07-05 19:45:06,870 - INFO - ⏳ Waiting 6.9s before next page...
+2025-07-05 19:45:13,760 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm
+2025-07-05 19:45:13,760 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-05 19:45:14,137 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-05 19:45:14,166 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:14,170 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:14,170 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm: 326375 chars, 30 listings
+2025-07-05 19:45:14,171 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-05 19:45:20,315 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm
+2025-07-05 19:45:20,315 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-05 19:45:20,869 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-05 19:45:21,032 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:21,036 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:21,036 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm: 326600 chars, 30 listings
+2025-07-05 19:45:21,037 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 19:45:26,750 - INFO - 📄 Scraping page 6: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm
+2025-07-05 19:45:26,750 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm (attempt 1)
+2025-07-05 19:45:27,347 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm "HTTP/2 200 OK"
+2025-07-05 19:45:27,376 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:27,381 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:27,381 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm: 321713 chars, 30 listings
+2025-07-05 19:45:27,382 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 19:45:33,083 - INFO - 📄 Scraping page 7: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm
+2025-07-05 19:45:33,083 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm (attempt 1)
+2025-07-05 19:45:33,426 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm "HTTP/2 200 OK"
+2025-07-05 19:45:33,620 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:33,625 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:33,625 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm: 322688 chars, 30 listings
+2025-07-05 19:45:33,626 - INFO - ⏳ Waiting 6.5s before next page...
+2025-07-05 19:45:40,168 - INFO - 📄 Scraping page 8: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm
+2025-07-05 19:45:40,168 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm (attempt 1)
+2025-07-05 19:45:40,613 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm "HTTP/2 200 OK"
+2025-07-05 19:45:40,629 - INFO - ✅ Request successful: 200
+2025-07-05 19:45:40,634 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:45:40,634 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm: 321460 chars, 30 listings
+2025-07-05 19:45:40,635 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-05 19:50:40,885 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-05 19:50:40,886 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-05 19:50:40,886 - INFO - 📄 Pagination: max_pages=50, max_listings=1500
+2025-07-05 19:50:40,886 - INFO - 🔍 Extract listings: True
+2025-07-05 19:50:40,886 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751737841s)
+2025-07-05 19:50:40,886 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-05 19:50:50,318 - INFO - ✅ Successfully generated session headers
+2025-07-05 19:50:50,318 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-05 19:50:50,681 - INFO - ✅ Headers refreshed successfully
+2025-07-05 19:50:50,700 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:50:50,700 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:50:50,700 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-viviendas/segovia-segovia/
+2025-07-05 19:50:50,700 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/ (attempt 1)
+2025-07-05 19:50:51,247 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-05 19:50:51,262 - INFO - ✅ Request successful: 200
+2025-07-05 19:50:51,267 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:50:51,267 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/: 334814 chars, 30 listings
+2025-07-05 19:50:51,268 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-05 19:50:56,610 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm
+2025-07-05 19:50:56,610 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-05 19:50:57,014 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-05 19:50:57,097 - INFO - ✅ Request successful: 200
+2025-07-05 19:50:57,102 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:50:57,102 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-2.htm: 331908 chars, 30 listings
+2025-07-05 19:50:57,103 - INFO - ⏳ Waiting 6.7s before next page...
+2025-07-05 19:51:03,824 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm
+2025-07-05 19:51:03,824 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-05 19:51:04,137 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-05 19:51:04,195 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:04,200 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:04,200 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-3.htm: 327347 chars, 30 listings
+2025-07-05 19:51:04,201 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-05 19:51:09,617 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm
+2025-07-05 19:51:09,617 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-05 19:51:09,935 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-05 19:51:10,013 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:10,021 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:10,021 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-4.htm: 326559 chars, 30 listings
+2025-07-05 19:51:10,023 - INFO - ⏳ Waiting 6.8s before next page...
+2025-07-05 19:51:16,813 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm
+2025-07-05 19:51:16,813 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-05 19:51:17,461 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-05 19:51:17,478 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:17,483 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:17,483 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-5.htm: 326496 chars, 30 listings
+2025-07-05 19:51:17,484 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-05 19:51:23,613 - INFO - 📄 Scraping page 6: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm
+2025-07-05 19:51:23,613 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm (attempt 1)
+2025-07-05 19:51:24,014 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm "HTTP/2 200 OK"
+2025-07-05 19:51:24,141 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:24,148 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:24,148 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-6.htm: 321809 chars, 30 listings
+2025-07-05 19:51:24,149 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-05 19:51:29,381 - INFO - 📄 Scraping page 7: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm
+2025-07-05 19:51:29,381 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm (attempt 1)
+2025-07-05 19:51:29,749 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm "HTTP/2 200 OK"
+2025-07-05 19:51:29,782 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:29,786 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:29,786 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-7.htm: 322680 chars, 30 listings
+2025-07-05 19:51:29,787 - INFO - ⏳ Waiting 5.5s before next page...
+2025-07-05 19:51:35,266 - INFO - 📄 Scraping page 8: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm
+2025-07-05 19:51:35,266 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm (attempt 1)
+2025-07-05 19:51:35,586 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm "HTTP/2 200 OK"
+2025-07-05 19:51:35,645 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:35,649 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:35,649 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-8.htm: 321460 chars, 30 listings
+2025-07-05 19:51:35,650 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 19:51:41,326 - INFO - 📄 Scraping page 9: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-9.htm
+2025-07-05 19:51:41,326 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-9.htm (attempt 1)
+2025-07-05 19:51:41,670 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-9.htm "HTTP/2 200 OK"
+2025-07-05 19:51:41,755 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:41,759 - INFO - 📋 Extracted 30 listings from page
+2025-07-05 19:51:41,759 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-9.htm: 314964 chars, 30 listings
+2025-07-05 19:51:41,760 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-05 19:51:47,429 - INFO - 📄 Scraping page 10: https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-10.htm
+2025-07-05 19:51:47,429 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-10.htm (attempt 1)
+2025-07-05 19:51:47,874 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-10.htm "HTTP/2 200 OK"
+2025-07-05 19:51:47,888 - INFO - ✅ Request successful: 200
+2025-07-05 19:51:47,889 - INFO - 📋 Extracted 9 listings from page
+2025-07-05 19:51:47,890 - INFO - 📄 Scraped https://www.idealista.com/alquiler-viviendas/segovia-segovia/pagina-10.htm: 215873 chars, 9 listings
+2025-07-05 19:51:47,890 - INFO - 🏁 No more pages found or reached duplicate URL
+2025-07-05 19:51:47,890 - INFO - ✅ Pagination complete: Scraped 9 pages, 279 total listings
+2025-07-05 19:51:47,890 - INFO - ✅ Scraping completed! Processed 10 pages, extracted 279 listings
+2025-07-05 19:51:47,893 - INFO - 💾 Page data saved to full_results.json
+2025-07-05 19:51:47,895 - INFO - 🏠 Listings saved to listings.json
+2025-07-07 03:30:47,282 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-07 03:30:47,287 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-07 03:30:47,287 - INFO - 📄 Pagination: max_pages=50, max_listings=1500
+2025-07-07 03:30:47,287 - INFO - 🔍 Extract listings: True
+2025-07-07 03:30:47,287 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751851847s)
+2025-07-07 03:30:47,287 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-07 03:30:51,892 - INFO - ✅ Successfully generated session headers
+2025-07-07 03:30:51,892 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-07 03:30:52,280 - INFO - ✅ Headers refreshed successfully
+2025-07-07 03:30:52,302 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 03:30:52,302 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 03:30:52,302 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 03:30:52,302 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/ (attempt 1)
+2025-07-07 03:30:52,706 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-07 03:30:52,767 - INFO - ✅ Request successful: 200
+2025-07-07 03:30:52,773 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 03:30:52,773 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/: 314383 chars, 30 listings
+2025-07-07 03:30:52,774 - INFO - ⏳ Waiting 7.0s before next page...
+2025-07-07 03:30:59,776 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm
+2025-07-07 03:30:59,776 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-07 03:31:01,278 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-07 03:31:01,311 - INFO - ✅ Request successful: 200
+2025-07-07 03:31:01,316 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 03:31:01,316 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm: 311462 chars, 30 listings
+2025-07-07 03:31:01,317 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-07 03:31:06,598 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm
+2025-07-07 03:31:06,599 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-07 03:31:07,616 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-07 03:31:07,715 - INFO - ✅ Request successful: 200
+2025-07-07 03:31:07,719 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 03:31:07,720 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm: 308475 chars, 30 listings
+2025-07-07 03:31:07,721 - INFO - ⏳ Waiting 6.8s before next page...
+2025-07-07 03:31:14,486 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm
+2025-07-07 03:31:14,486 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-07 03:31:15,198 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-07 03:31:15,214 - INFO - ✅ Request successful: 200
+2025-07-07 03:31:15,219 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 03:31:15,219 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm: 303102 chars, 30 listings
+2025-07-07 03:31:15,220 - INFO - ⏳ Waiting 5.6s before next page...
+2025-07-07 03:31:20,803 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm
+2025-07-07 03:31:20,803 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-07 03:31:21,636 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-07 03:31:22,032 - INFO - ✅ Request successful: 200
+2025-07-07 03:31:22,034 - INFO - 📋 Extracted 12 listings from page
+2025-07-07 03:31:22,034 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm: 217269 chars, 12 listings
+2025-07-07 03:31:22,035 - INFO - 🏁 No more pages found or reached duplicate URL
+2025-07-07 03:31:22,035 - INFO - ✅ Pagination complete: Scraped 4 pages, 132 total listings
+2025-07-07 03:31:22,035 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 132 listings
+2025-07-07 03:31:22,036 - INFO - 💾 Page data saved to full_results.json
+2025-07-07 03:31:22,037 - INFO - 🏠 Listings saved to listings.json
+2025-07-07 04:01:56,554 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-07 04:01:56,554 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-07 04:01:56,554 - INFO - 📄 Pagination: max_pages=5, max_listings=1500
+2025-07-07 04:01:56,555 - INFO - 🔍 Extract listings: True
+2025-07-07 04:01:56,555 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751853717s)
+2025-07-07 04:01:56,555 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-07 04:02:00,722 - INFO - ✅ Successfully generated session headers
+2025-07-07 04:02:00,722 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-07 04:02:01,234 - INFO - ✅ Headers refreshed successfully
+2025-07-07 04:02:01,260 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:02:01,260 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:02:01,260 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:02:01,260 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/ (attempt 1)
+2025-07-07 04:02:01,706 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-07 04:02:01,755 - INFO - ✅ Request successful: 200
+2025-07-07 04:02:01,762 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:02:01,762 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/: 314436 chars, 30 listings
+2025-07-07 04:02:01,763 - INFO - ⏳ Waiting 6.5s before next page...
+2025-07-07 04:02:08,250 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm
+2025-07-07 04:02:08,250 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-07 04:02:08,511 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-07 04:02:08,554 - INFO - ✅ Request successful: 200
+2025-07-07 04:02:08,559 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:02:08,559 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm: 311460 chars, 30 listings
+2025-07-07 04:02:08,560 - INFO - ⏳ Waiting 5.1s before next page...
+2025-07-07 04:02:13,676 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm
+2025-07-07 04:02:13,676 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-07 04:02:13,949 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-07 04:02:14,005 - INFO - ✅ Request successful: 200
+2025-07-07 04:02:14,010 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:02:14,010 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm: 309091 chars, 30 listings
+2025-07-07 04:02:14,011 - INFO - ⏳ Waiting 6.2s before next page...
+2025-07-07 04:02:20,212 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm
+2025-07-07 04:02:20,212 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-07 04:02:20,472 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-07 04:02:20,528 - INFO - ✅ Request successful: 200
+2025-07-07 04:02:20,533 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:02:20,533 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm: 303569 chars, 30 listings
+2025-07-07 04:02:20,534 - INFO - ⏳ Waiting 6.9s before next page...
+2025-07-07 04:02:27,460 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm
+2025-07-07 04:02:27,460 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-07 04:02:27,675 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-07 04:02:27,711 - INFO - ✅ Request successful: 200
+2025-07-07 04:02:27,713 - INFO - 📋 Extracted 12 listings from page
+2025-07-07 04:02:27,713 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm: 217269 chars, 12 listings
+2025-07-07 04:02:27,714 - INFO - 🏁 No more pages found or reached duplicate URL
+2025-07-07 04:02:27,714 - INFO - ✅ Pagination complete: Scraped 4 pages, 132 total listings
+2025-07-07 04:02:27,714 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 132 listings
+2025-07-07 04:03:24,608 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-07 04:03:24,608 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-07 04:03:24,608 - INFO - 📄 Pagination: max_pages=5, max_listings=1500
+2025-07-07 04:03:24,608 - INFO - 🔍 Extract listings: True
+2025-07-07 04:03:24,608 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751853805s)
+2025-07-07 04:03:24,608 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-07 04:03:28,756 - INFO - ✅ Successfully generated session headers
+2025-07-07 04:03:28,756 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-07 04:03:29,999 - INFO - ✅ Headers refreshed successfully
+2025-07-07 04:03:30,021 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:03:30,021 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:03:30,021 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:03:30,021 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/ (attempt 1)
+2025-07-07 04:03:30,488 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-07 04:03:30,534 - INFO - ✅ Request successful: 200
+2025-07-07 04:03:30,540 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:03:30,540 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/: 314386 chars, 30 listings
+2025-07-07 04:03:30,542 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-07 04:03:37,161 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm
+2025-07-07 04:03:37,161 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm (attempt 1)
+2025-07-07 04:03:37,422 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm "HTTP/2 200 OK"
+2025-07-07 04:03:37,469 - INFO - ✅ Request successful: 200
+2025-07-07 04:03:37,474 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:03:37,474 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-2.htm: 311463 chars, 30 listings
+2025-07-07 04:03:37,476 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-07 04:03:42,836 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm
+2025-07-07 04:03:42,836 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm (attempt 1)
+2025-07-07 04:03:43,099 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm "HTTP/2 200 OK"
+2025-07-07 04:03:43,151 - INFO - ✅ Request successful: 200
+2025-07-07 04:03:43,156 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:03:43,156 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-3.htm: 309429 chars, 30 listings
+2025-07-07 04:03:43,158 - INFO - ⏳ Waiting 5.0s before next page...
+2025-07-07 04:03:48,207 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm
+2025-07-07 04:03:48,207 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm (attempt 1)
+2025-07-07 04:03:48,611 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm "HTTP/2 200 OK"
+2025-07-07 04:03:48,656 - INFO - ✅ Request successful: 200
+2025-07-07 04:03:48,669 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:03:48,669 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-4.htm: 304580 chars, 30 listings
+2025-07-07 04:03:48,671 - INFO - ⏳ Waiting 6.4s before next page...
+2025-07-07 04:03:55,085 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm
+2025-07-07 04:03:55,085 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm (attempt 1)
+2025-07-07 04:03:55,373 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm "HTTP/2 200 OK"
+2025-07-07 04:03:55,400 - INFO - ✅ Request successful: 200
+2025-07-07 04:03:55,402 - INFO - 📋 Extracted 12 listings from page
+2025-07-07 04:03:55,402 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/pagina-5.htm: 217272 chars, 12 listings
+2025-07-07 04:03:55,403 - INFO - 🏁 No more pages found or reached duplicate URL
+2025-07-07 04:03:55,403 - INFO - ✅ Pagination complete: Scraped 4 pages, 132 total listings
+2025-07-07 04:03:55,403 - INFO - ✅ Scraping completed! Processed 5 pages, extracted 132 listings
+2025-07-07 04:04:42,969 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-07 04:04:42,969 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-07 04:04:42,969 - INFO - 📄 Pagination: max_pages=1, max_listings=1500
+2025-07-07 04:04:42,969 - INFO - 🔍 Extract listings: True
+2025-07-07 04:04:42,969 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751853883s)
+2025-07-07 04:04:42,969 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-07 04:04:47,008 - INFO - ✅ Successfully generated session headers
+2025-07-07 04:04:47,009 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-07 04:04:47,459 - INFO - ✅ Headers refreshed successfully
+2025-07-07 04:04:47,481 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:04:47,481 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:04:47,481 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-habitacion/segovia-segovia/
+2025-07-07 04:04:47,481 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/segovia-segovia/ (attempt 1)
+2025-07-07 04:04:47,941 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/segovia-segovia/ "HTTP/2 200 OK"
+2025-07-07 04:04:48,009 - INFO - ✅ Request successful: 200
+2025-07-07 04:04:48,015 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 04:04:48,015 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/segovia-segovia/: 314383 chars, 30 listings
+2025-07-07 04:04:48,016 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-07 04:04:53,743 - INFO - ✅ Pagination complete: Scraped 1 pages, 30 total listings
+2025-07-07 04:04:53,743 - INFO - ✅ Scraping completed! Processed 1 pages, extracted 30 listings
+2025-07-07 04:04:53,744 - INFO - 💾 Page data saved to test.json
+2025-07-07 08:14:00,871 - INFO - 🚀 Starting scraper with 1 URLs
+2025-07-07 08:14:00,877 - INFO - ⚙️ Config: delay=5.0s, refresh_after=100 requests
+2025-07-07 08:14:00,877 - INFO - 📄 Pagination: max_pages=300, max_listings=1500
+2025-07-07 08:14:00,877 - INFO - 🔍 Extract listings: True
+2025-07-07 08:14:00,877 - INFO - 🔄 Refreshing headers (requests: 0, time since last: 1751868841s)
+2025-07-07 08:14:00,877 - INFO - 🚀 Launching Camoufox to generate session headers...
+2025-07-07 08:14:05,099 - INFO - ✅ Successfully generated session headers
+2025-07-07 08:14:05,100 - INFO - 📋 Generated User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:135.0) Gecko/20100101 Firefox/135.0
+2025-07-07 08:14:05,545 - INFO - ✅ Headers refreshed successfully
+2025-07-07 08:14:05,566 - INFO - 📊 Processing URL 1/1: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/
+2025-07-07 08:14:05,566 - INFO - 🔄 Starting pagination scrape from https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/
+2025-07-07 08:14:05,566 - INFO - 📄 Scraping page 1: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/
+2025-07-07 08:14:05,566 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/ (attempt 1)
+2025-07-07 08:14:06,117 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/ "HTTP/2 200 OK"
+2025-07-07 08:14:06,234 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:06,241 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:06,241 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/: 313756 chars, 30 listings
+2025-07-07 08:14:06,242 - INFO - ⏳ Waiting 6.2s before next page...
+2025-07-07 08:14:12,471 - INFO - 📄 Scraping page 2: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-2.htm
+2025-07-07 08:14:12,471 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-2.htm (attempt 1)
+2025-07-07 08:14:12,825 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-2.htm "HTTP/2 200 OK"
+2025-07-07 08:14:12,953 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:12,960 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:12,960 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-2.htm: 307532 chars, 30 listings
+2025-07-07 08:14:12,961 - INFO - ⏳ Waiting 6.3s before next page...
+2025-07-07 08:14:19,300 - INFO - 📄 Scraping page 3: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-3.htm
+2025-07-07 08:14:19,300 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-3.htm (attempt 1)
+2025-07-07 08:14:19,936 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-3.htm "HTTP/2 200 OK"
+2025-07-07 08:14:20,016 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:20,022 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:20,022 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-3.htm: 312501 chars, 30 listings
+2025-07-07 08:14:20,023 - INFO - ⏳ Waiting 5.0s before next page...
+2025-07-07 08:14:25,033 - INFO - 📄 Scraping page 4: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-4.htm
+2025-07-07 08:14:25,033 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-4.htm (attempt 1)
+2025-07-07 08:14:25,840 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-4.htm "HTTP/2 200 OK"
+2025-07-07 08:14:25,874 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:25,879 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:25,879 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-4.htm: 329894 chars, 30 listings
+2025-07-07 08:14:25,881 - INFO - ⏳ Waiting 6.7s before next page...
+2025-07-07 08:14:32,618 - INFO - 📄 Scraping page 5: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-5.htm
+2025-07-07 08:14:32,618 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-5.htm (attempt 1)
+2025-07-07 08:14:33,247 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-5.htm "HTTP/2 200 OK"
+2025-07-07 08:14:33,269 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:33,275 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:33,275 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-5.htm: 325159 chars, 30 listings
+2025-07-07 08:14:33,276 - INFO - ⏳ Waiting 6.3s before next page...
+2025-07-07 08:14:39,570 - INFO - 📄 Scraping page 6: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-6.htm
+2025-07-07 08:14:39,570 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-6.htm (attempt 1)
+2025-07-07 08:14:39,992 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-6.htm "HTTP/2 200 OK"
+2025-07-07 08:14:40,115 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:40,121 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:40,121 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-6.htm: 323329 chars, 30 listings
+2025-07-07 08:14:40,122 - INFO - ⏳ Waiting 6.0s before next page...
+2025-07-07 08:14:46,122 - INFO - 📄 Scraping page 7: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-7.htm
+2025-07-07 08:14:46,122 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-7.htm (attempt 1)
+2025-07-07 08:14:46,573 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-7.htm "HTTP/2 200 OK"
+2025-07-07 08:14:46,638 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:46,644 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:46,644 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-7.htm: 332722 chars, 30 listings
+2025-07-07 08:14:46,645 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-07 08:14:53,245 - INFO - 📄 Scraping page 8: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-8.htm
+2025-07-07 08:14:53,245 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-8.htm (attempt 1)
+2025-07-07 08:14:53,897 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-8.htm "HTTP/2 200 OK"
+2025-07-07 08:14:53,976 - INFO - ✅ Request successful: 200
+2025-07-07 08:14:53,982 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:14:53,982 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-8.htm: 326283 chars, 30 listings
+2025-07-07 08:14:53,983 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-07 08:15:00,619 - INFO - 📄 Scraping page 9: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-9.htm
+2025-07-07 08:15:00,619 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-9.htm (attempt 1)
+2025-07-07 08:15:01,027 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-9.htm "HTTP/2 200 OK"
+2025-07-07 08:15:01,140 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:01,145 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:01,145 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-9.htm: 320605 chars, 30 listings
+2025-07-07 08:15:01,146 - INFO - ⏳ Waiting 7.0s before next page...
+2025-07-07 08:15:08,150 - INFO - 📄 Scraping page 10: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-10.htm
+2025-07-07 08:15:08,150 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-10.htm (attempt 1)
+2025-07-07 08:15:08,746 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-10.htm "HTTP/2 200 OK"
+2025-07-07 08:15:08,804 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:08,810 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:08,810 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-10.htm: 322360 chars, 30 listings
+2025-07-07 08:15:08,811 - INFO - ⏳ Waiting 5.6s before next page...
+2025-07-07 08:15:14,467 - INFO - 📄 Scraping page 11: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-11.htm
+2025-07-07 08:15:14,467 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-11.htm (attempt 1)
+2025-07-07 08:15:14,922 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-11.htm "HTTP/2 200 OK"
+2025-07-07 08:15:14,932 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:14,937 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:14,937 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-11.htm: 315749 chars, 30 listings
+2025-07-07 08:15:14,938 - INFO - ⏳ Waiting 6.9s before next page...
+2025-07-07 08:15:21,797 - INFO - 📄 Scraping page 12: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-12.htm
+2025-07-07 08:15:21,798 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-12.htm (attempt 1)
+2025-07-07 08:15:22,206 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-12.htm "HTTP/2 200 OK"
+2025-07-07 08:15:22,345 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:22,350 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:22,350 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-12.htm: 317012 chars, 30 listings
+2025-07-07 08:15:22,352 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-07 08:15:27,746 - INFO - 📄 Scraping page 13: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-13.htm
+2025-07-07 08:15:27,746 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-13.htm (attempt 1)
+2025-07-07 08:15:28,509 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-13.htm "HTTP/2 200 OK"
+2025-07-07 08:15:28,521 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:28,530 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:28,531 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-13.htm: 320559 chars, 30 listings
+2025-07-07 08:15:28,532 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-07 08:15:33,767 - INFO - 📄 Scraping page 14: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-14.htm
+2025-07-07 08:15:33,767 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-14.htm (attempt 1)
+2025-07-07 08:15:34,206 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-14.htm "HTTP/2 200 OK"
+2025-07-07 08:15:34,459 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:34,464 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:34,465 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-14.htm: 324554 chars, 30 listings
+2025-07-07 08:15:34,466 - INFO - ⏳ Waiting 5.5s before next page...
+2025-07-07 08:15:40,010 - INFO - 📄 Scraping page 15: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-15.htm
+2025-07-07 08:15:40,010 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-15.htm (attempt 1)
+2025-07-07 08:15:40,608 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-15.htm "HTTP/2 200 OK"
+2025-07-07 08:15:40,617 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:40,623 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:40,623 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-15.htm: 321850 chars, 30 listings
+2025-07-07 08:15:40,624 - INFO - ⏳ Waiting 6.3s before next page...
+2025-07-07 08:15:46,943 - INFO - 📄 Scraping page 16: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-16.htm
+2025-07-07 08:15:46,943 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-16.htm (attempt 1)
+2025-07-07 08:15:47,391 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-16.htm "HTTP/2 200 OK"
+2025-07-07 08:15:47,482 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:47,487 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:47,487 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-16.htm: 319658 chars, 30 listings
+2025-07-07 08:15:47,488 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-07 08:15:53,551 - INFO - 📄 Scraping page 17: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-17.htm
+2025-07-07 08:15:53,552 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-17.htm (attempt 1)
+2025-07-07 08:15:54,057 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-17.htm "HTTP/2 200 OK"
+2025-07-07 08:15:54,159 - INFO - ✅ Request successful: 200
+2025-07-07 08:15:54,164 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:15:54,164 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-17.htm: 316372 chars, 30 listings
+2025-07-07 08:15:54,165 - INFO - ⏳ Waiting 6.7s before next page...
+2025-07-07 08:16:00,857 - INFO - 📄 Scraping page 18: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-18.htm
+2025-07-07 08:16:00,857 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-18.htm (attempt 1)
+2025-07-07 08:16:01,275 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-18.htm "HTTP/2 200 OK"
+2025-07-07 08:16:01,392 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:01,397 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:01,397 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-18.htm: 314376 chars, 30 listings
+2025-07-07 08:16:01,398 - INFO - ⏳ Waiting 6.5s before next page...
+2025-07-07 08:16:07,885 - INFO - 📄 Scraping page 19: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-19.htm
+2025-07-07 08:16:07,886 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-19.htm (attempt 1)
+2025-07-07 08:16:08,289 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-19.htm "HTTP/2 200 OK"
+2025-07-07 08:16:08,420 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:08,425 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:08,425 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-19.htm: 315836 chars, 30 listings
+2025-07-07 08:16:08,426 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-07 08:16:14,302 - INFO - 📄 Scraping page 20: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-20.htm
+2025-07-07 08:16:14,302 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-20.htm (attempt 1)
+2025-07-07 08:16:14,862 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-20.htm "HTTP/2 200 OK"
+2025-07-07 08:16:14,905 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:14,910 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:14,910 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-20.htm: 316012 chars, 30 listings
+2025-07-07 08:16:14,911 - INFO - ⏳ Waiting 5.7s before next page...
+2025-07-07 08:16:20,576 - INFO - 📄 Scraping page 21: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-21.htm
+2025-07-07 08:16:20,576 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-21.htm (attempt 1)
+2025-07-07 08:16:21,191 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-21.htm "HTTP/2 200 OK"
+2025-07-07 08:16:21,228 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:21,234 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:21,234 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-21.htm: 314211 chars, 30 listings
+2025-07-07 08:16:21,235 - INFO - ⏳ Waiting 5.6s before next page...
+2025-07-07 08:16:26,831 - INFO - 📄 Scraping page 22: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-22.htm
+2025-07-07 08:16:26,832 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-22.htm (attempt 1)
+2025-07-07 08:16:27,491 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-22.htm "HTTP/2 200 OK"
+2025-07-07 08:16:27,505 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:27,511 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:27,511 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-22.htm: 318612 chars, 30 listings
+2025-07-07 08:16:27,513 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-07 08:16:33,637 - INFO - 📄 Scraping page 23: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-23.htm
+2025-07-07 08:16:33,637 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-23.htm (attempt 1)
+2025-07-07 08:16:33,998 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-23.htm "HTTP/2 200 OK"
+2025-07-07 08:16:34,115 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:34,120 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:34,121 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-23.htm: 317110 chars, 30 listings
+2025-07-07 08:16:34,122 - INFO - ⏳ Waiting 6.4s before next page...
+2025-07-07 08:16:40,564 - INFO - 📄 Scraping page 24: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-24.htm
+2025-07-07 08:16:40,564 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-24.htm (attempt 1)
+2025-07-07 08:16:41,069 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-24.htm "HTTP/2 200 OK"
+2025-07-07 08:16:41,149 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:41,155 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:41,155 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-24.htm: 311879 chars, 30 listings
+2025-07-07 08:16:41,156 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-07 08:16:47,752 - INFO - 📄 Scraping page 25: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-25.htm
+2025-07-07 08:16:47,752 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-25.htm (attempt 1)
+2025-07-07 08:16:48,144 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-25.htm "HTTP/2 200 OK"
+2025-07-07 08:16:48,267 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:48,274 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:48,274 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-25.htm: 313986 chars, 30 listings
+2025-07-07 08:16:48,275 - INFO - ⏳ Waiting 6.0s before next page...
+2025-07-07 08:16:54,312 - INFO - 📄 Scraping page 26: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-26.htm
+2025-07-07 08:16:54,312 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-26.htm (attempt 1)
+2025-07-07 08:16:54,970 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-26.htm "HTTP/2 200 OK"
+2025-07-07 08:16:54,986 - INFO - ✅ Request successful: 200
+2025-07-07 08:16:54,992 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:16:54,993 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-26.htm: 313762 chars, 30 listings
+2025-07-07 08:16:54,994 - INFO - ⏳ Waiting 6.8s before next page...
+2025-07-07 08:17:01,762 - INFO - 📄 Scraping page 27: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-27.htm
+2025-07-07 08:17:01,762 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-27.htm (attempt 1)
+2025-07-07 08:17:02,146 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-27.htm "HTTP/2 200 OK"
+2025-07-07 08:17:02,352 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:02,357 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:02,357 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-27.htm: 313981 chars, 30 listings
+2025-07-07 08:17:02,358 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-07 08:17:07,648 - INFO - 📄 Scraping page 28: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-28.htm
+2025-07-07 08:17:07,648 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-28.htm (attempt 1)
+2025-07-07 08:17:08,407 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-28.htm "HTTP/2 200 OK"
+2025-07-07 08:17:08,421 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:08,427 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:08,427 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-28.htm: 313005 chars, 30 listings
+2025-07-07 08:17:08,428 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-07 08:17:13,716 - INFO - 📄 Scraping page 29: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-29.htm
+2025-07-07 08:17:13,716 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-29.htm (attempt 1)
+2025-07-07 08:17:15,241 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-29.htm "HTTP/2 200 OK"
+2025-07-07 08:17:15,270 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:15,275 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:15,275 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-29.htm: 314573 chars, 30 listings
+2025-07-07 08:17:15,276 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-07 08:17:21,165 - INFO - 📄 Scraping page 30: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-30.htm
+2025-07-07 08:17:21,166 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-30.htm (attempt 1)
+2025-07-07 08:17:21,815 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-30.htm "HTTP/2 200 OK"
+2025-07-07 08:17:22,147 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:22,152 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:22,152 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-30.htm: 315336 chars, 30 listings
+2025-07-07 08:17:22,153 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-07 08:17:27,592 - INFO - 📄 Scraping page 31: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-31.htm
+2025-07-07 08:17:27,592 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-31.htm (attempt 1)
+2025-07-07 08:17:28,351 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-31.htm "HTTP/2 200 OK"
+2025-07-07 08:17:28,516 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:28,522 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:28,522 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-31.htm: 312870 chars, 30 listings
+2025-07-07 08:17:28,523 - INFO - ⏳ Waiting 6.6s before next page...
+2025-07-07 08:17:35,151 - INFO - 📄 Scraping page 32: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-32.htm
+2025-07-07 08:17:35,152 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-32.htm (attempt 1)
+2025-07-07 08:17:35,726 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-32.htm "HTTP/2 200 OK"
+2025-07-07 08:17:35,741 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:35,746 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:35,746 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-32.htm: 314342 chars, 30 listings
+2025-07-07 08:17:35,747 - INFO - ⏳ Waiting 7.0s before next page...
+2025-07-07 08:17:42,732 - INFO - 📄 Scraping page 33: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-33.htm
+2025-07-07 08:17:42,732 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-33.htm (attempt 1)
+2025-07-07 08:17:43,299 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-33.htm "HTTP/2 200 OK"
+2025-07-07 08:17:43,311 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:43,316 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:43,317 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-33.htm: 314484 chars, 30 listings
+2025-07-07 08:17:43,318 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-07 08:17:49,228 - INFO - 📄 Scraping page 34: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-34.htm
+2025-07-07 08:17:49,228 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-34.htm (attempt 1)
+2025-07-07 08:17:49,924 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-34.htm "HTTP/2 200 OK"
+2025-07-07 08:17:49,936 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:49,942 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:49,942 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-34.htm: 312013 chars, 30 listings
+2025-07-07 08:17:49,943 - INFO - ⏳ Waiting 5.1s before next page...
+2025-07-07 08:17:55,004 - INFO - 📄 Scraping page 35: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-35.htm
+2025-07-07 08:17:55,004 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-35.htm (attempt 1)
+2025-07-07 08:17:55,693 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-35.htm "HTTP/2 200 OK"
+2025-07-07 08:17:55,713 - INFO - ✅ Request successful: 200
+2025-07-07 08:17:55,718 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:17:55,718 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-35.htm: 314603 chars, 30 listings
+2025-07-07 08:17:55,719 - INFO - ⏳ Waiting 5.1s before next page...
+2025-07-07 08:18:00,787 - INFO - 📄 Scraping page 36: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-36.htm
+2025-07-07 08:18:00,787 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-36.htm (attempt 1)
+2025-07-07 08:18:01,178 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-36.htm "HTTP/2 200 OK"
+2025-07-07 08:18:01,299 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:01,305 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:01,305 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-36.htm: 315811 chars, 30 listings
+2025-07-07 08:18:01,306 - INFO - ⏳ Waiting 6.8s before next page...
+2025-07-07 08:18:08,085 - INFO - 📄 Scraping page 37: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-37.htm
+2025-07-07 08:18:08,085 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-37.htm (attempt 1)
+2025-07-07 08:18:08,665 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-37.htm "HTTP/2 200 OK"
+2025-07-07 08:18:08,674 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:08,679 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:08,679 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-37.htm: 313894 chars, 30 listings
+2025-07-07 08:18:08,680 - INFO - ⏳ Waiting 5.8s before next page...
+2025-07-07 08:18:14,475 - INFO - 📄 Scraping page 38: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-38.htm
+2025-07-07 08:18:14,475 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-38.htm (attempt 1)
+2025-07-07 08:18:15,245 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-38.htm "HTTP/2 200 OK"
+2025-07-07 08:18:15,268 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:15,273 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:15,273 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-38.htm: 314766 chars, 30 listings
+2025-07-07 08:18:15,274 - INFO - ⏳ Waiting 6.1s before next page...
+2025-07-07 08:18:21,337 - INFO - 📄 Scraping page 39: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-39.htm
+2025-07-07 08:18:21,337 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-39.htm (attempt 1)
+2025-07-07 08:18:21,862 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-39.htm "HTTP/2 200 OK"
+2025-07-07 08:18:22,283 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:22,288 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:22,288 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-39.htm: 311487 chars, 30 listings
+2025-07-07 08:18:22,290 - INFO - ⏳ Waiting 6.5s before next page...
+2025-07-07 08:18:28,833 - INFO - 📄 Scraping page 40: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-40.htm
+2025-07-07 08:18:28,833 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-40.htm (attempt 1)
+2025-07-07 08:18:29,349 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-40.htm "HTTP/2 200 OK"
+2025-07-07 08:18:29,360 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:29,365 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:29,365 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-40.htm: 313283 chars, 30 listings
+2025-07-07 08:18:29,366 - INFO - ⏳ Waiting 5.9s before next page...
+2025-07-07 08:18:35,243 - INFO - 📄 Scraping page 41: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-41.htm
+2025-07-07 08:18:35,243 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-41.htm (attempt 1)
+2025-07-07 08:18:35,903 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-41.htm "HTTP/2 200 OK"
+2025-07-07 08:18:35,919 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:35,925 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:35,926 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-41.htm: 311755 chars, 30 listings
+2025-07-07 08:18:35,927 - INFO - ⏳ Waiting 6.4s before next page...
+2025-07-07 08:18:42,351 - INFO - 📄 Scraping page 42: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-42.htm
+2025-07-07 08:18:42,351 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-42.htm (attempt 1)
+2025-07-07 08:18:42,849 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-42.htm "HTTP/2 200 OK"
+2025-07-07 08:18:42,961 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:42,966 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:42,966 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-42.htm: 313885 chars, 30 listings
+2025-07-07 08:18:42,967 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-07 08:18:48,403 - INFO - 📄 Scraping page 43: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-43.htm
+2025-07-07 08:18:48,403 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-43.htm (attempt 1)
+2025-07-07 08:18:48,862 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-43.htm "HTTP/2 200 OK"
+2025-07-07 08:18:48,872 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:48,877 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:48,877 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-43.htm: 313178 chars, 30 listings
+2025-07-07 08:18:48,878 - INFO - ⏳ Waiting 7.0s before next page...
+2025-07-07 08:18:55,872 - INFO - 📄 Scraping page 44: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-44.htm
+2025-07-07 08:18:55,872 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-44.htm (attempt 1)
+2025-07-07 08:18:56,248 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-44.htm "HTTP/2 200 OK"
+2025-07-07 08:18:56,326 - INFO - ✅ Request successful: 200
+2025-07-07 08:18:56,331 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:18:56,331 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-44.htm: 312651 chars, 30 listings
+2025-07-07 08:18:56,332 - INFO - ⏳ Waiting 6.9s before next page...
+2025-07-07 08:19:03,235 - INFO - 📄 Scraping page 45: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-45.htm
+2025-07-07 08:19:03,235 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-45.htm (attempt 1)
+2025-07-07 08:19:03,616 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-45.htm "HTTP/2 200 OK"
+2025-07-07 08:19:03,781 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:03,786 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:03,786 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-45.htm: 312026 chars, 30 listings
+2025-07-07 08:19:03,787 - INFO - ⏳ Waiting 5.3s before next page...
+2025-07-07 08:19:09,104 - INFO - 📄 Scraping page 46: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-46.htm
+2025-07-07 08:19:09,104 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-46.htm (attempt 1)
+2025-07-07 08:19:09,522 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-46.htm "HTTP/2 200 OK"
+2025-07-07 08:19:09,911 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:09,916 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:09,916 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-46.htm: 310118 chars, 30 listings
+2025-07-07 08:19:09,917 - INFO - ⏳ Waiting 5.2s before next page...
+2025-07-07 08:19:15,150 - INFO - 📄 Scraping page 47: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-47.htm
+2025-07-07 08:19:15,150 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-47.htm (attempt 1)
+2025-07-07 08:19:15,894 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-47.htm "HTTP/2 200 OK"
+2025-07-07 08:19:15,906 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:15,910 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:15,911 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-47.htm: 259835 chars, 30 listings
+2025-07-07 08:19:15,912 - INFO - ⏳ Waiting 5.1s before next page...
+2025-07-07 08:19:21,018 - INFO - 📄 Scraping page 48: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-48.htm
+2025-07-07 08:19:21,018 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-48.htm (attempt 1)
+2025-07-07 08:19:21,643 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-48.htm "HTTP/2 200 OK"
+2025-07-07 08:19:21,662 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:21,667 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:21,667 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-48.htm: 286966 chars, 30 listings
+2025-07-07 08:19:21,669 - INFO - ⏳ Waiting 5.6s before next page...
+2025-07-07 08:19:27,305 - INFO - 📄 Scraping page 49: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-49.htm
+2025-07-07 08:19:27,306 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-49.htm (attempt 1)
+2025-07-07 08:19:27,922 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-49.htm "HTTP/2 200 OK"
+2025-07-07 08:19:27,935 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:27,940 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:27,940 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-49.htm: 318346 chars, 30 listings
+2025-07-07 08:19:27,942 - INFO - ⏳ Waiting 6.7s before next page...
+2025-07-07 08:19:34,681 - INFO - 📄 Scraping page 50: https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-50.htm
+2025-07-07 08:19:34,681 - INFO - 🌐 Making GET request to https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-50.htm (attempt 1)
+2025-07-07 08:19:35,296 - INFO - HTTP Request: GET https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-50.htm "HTTP/2 200 OK"
+2025-07-07 08:19:35,308 - INFO - ✅ Request successful: 200
+2025-07-07 08:19:35,313 - INFO - 📋 Extracted 30 listings from page
+2025-07-07 08:19:35,313 - INFO - 📄 Scraped https://www.idealista.com/alquiler-habitacion/sevilla-sevilla/pagina-50.htm: 313622 chars, 30 listings
+2025-07-07 08:19:35,315 - INFO - ⏳ Waiting 5.4s before next page...
+2025-07-07 08:19:40,758 - INFO - ✅ Pagination complete: Scraped 50 pages, 1500 total listings
+2025-07-07 08:19:40,758 - INFO - ✅ Scraping completed! Processed 50 pages, extracted 1500 listings
+2025-07-07 08:19:40,777 - INFO - 💾 Page data saved to test.json
+2025-07-09 21:36:22,132 - modularized.database - INFO - Fetching active capitals from: http://localhost:3001/capitals
+2025-07-09 21:36:22,177 - httpx - INFO - HTTP Request: GET http://localhost:3001/capitals?is_active=eq.true&select=id%2Cidealista_slug "HTTP/1.1 200 OK"
+2025-07-09 21:36:22,178 - modularized.database - INFO - Successfully fetched 112 active capitals.
+2025-07-09 21:36:22,181 - httpx - INFO - HTTP Request: GET http://localhost:3001/scraper_status?scraper_type=eq.habitacion&select=last_processed_capital_id "HTTP/1.1 200 OK"
+2025-07-09 21:36:22,182 - modularized.database - INFO - Resuming habitacion scrape from capital_id: 1
+2025-07-09 21:36:22,207 - __main__ - INFO - --- Processing capital 1/112: albacete-albacete (ID: 1) ---
+2025-07-09 21:36:22,207 - modularized.base_headers - INFO - 🔄 Refreshing headers...
+2025-07-09 21:36:22,207 - modularized.base_headers - INFO - 🚀 Launching Camoufox to generate real session headers...
+2025-07-09 21:36:33,260 - modularized.base_headers - INFO - ✅ Captured real browser headers
+2025-07-09 21:36:33,260 - modularized.base_headers - INFO - 🍪 Injected cookies: userUUID=6a6e891a-d075-4afb-93bc-ac1dfc9583d2; SESSION=43d96ceac90fd93d~db9c289f...
+2025-07-09 21:36:33,861 - __main__ - INFO - 🌐 Making request to https://www.idealista.com/alquiler-habitaciones/albacete-albacete/ (attempt 1)
+2025-07-09 21:36:33,902 - __main__ - ERROR - ❌ Request error: <StreamReset stream_id:1, error_code:1, remote_reset:True> (attempt 1)
+2025-07-09 21:36:38,907 - __main__ - INFO - 🌐 Making request to https://www.idealista.com/alquiler-habitaciones/albacete-albacete/ (attempt 2)
+2025-07-09 21:36:38,940 - __main__ - ERROR - ❌ Request error: <StreamReset stream_id:1, error_code:1, remote_reset:True> (attempt 2)
+2025-07-09 21:36:44,792 - __main__ - INFO - 
+🛑 Scraper interrupted by user.
